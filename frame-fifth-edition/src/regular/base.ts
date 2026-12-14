@@ -6,3 +6,4 @@ export { default as g } from "./g.png";
 export { default as m } from "./m.png";
 export { default as a } from "./a.png";
 export { default as c } from "./c.png";
+export { default as l } from "./l.png";
