@@ -1,0 +1,13 @@
+{
+  "id": "com.zeylathgh.empty.fourth-edition",
+  "slug": "fourth-edition",
+  "entry": "./src/index.ts",
+  "export": "fourthEditionFrame",
+  "private": true,
+  "author": {
+    "name": "Zeylath-gh",
+    "url": "https://github.com/Zeylath-gh"
+  },
+  "license": "NOASSERTION",
+  "homepage": "https://github.com/Zeylath-gh/Empty"
+}

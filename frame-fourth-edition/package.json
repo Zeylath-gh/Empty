@@ -1,0 +1,29 @@
+{
+  "name": "frame-fourth-edition",
+  "version": "0.1.0",
+  "description": "Private 4th Edition frame scaffold without image assets.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zeylath-gh/Empty.git",
+    "directory": "frame-fourth-edition"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./extend": {
+      "types": "./src/extend.ts",
+      "default": "./src/extend.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "@cardanvil/frame-kit": "workspace:^"
+  },
+  "devDependencies": {
+    "@cardanvil/frame-kit": "workspace:^"
+  }
+}
