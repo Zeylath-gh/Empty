@@ -50,9 +50,9 @@ const boxes: CardBoxes = {
   },
   setSymbol: {
     x: 2510,
-    y: 2446,
+    y: 2463,
     width: 300,
-    height: 158,
+    height: 125,
   },
   rules: {
     x: 520,
