@@ -1,5 +1,5 @@
 /**
- * Public API for frames that derive from Retro.
+ * Public API for frames that derive from Fifth Edition.
  *
  * Everything exported here is part of this package's contract: a breaking
  * change is a breaking change for every dependent frame. Keep it to pieces

@@ -1,7 +1,7 @@
 import {
   CollectorInfoBox,
   Frame,
-  retroCollectorInfoLines,
+  retroCollectorInfoLines as fifthEditionCollectorInfoLines,
   TemplateSettingsConfig,
   withCollectorInfoDefaults,
 } from "@cardanvil/frame-kit";
@@ -9,8 +9,7 @@ import {
 import preview from "./preview.png";
 import { regularLayoutConfig } from "./regular/config";
 
-// Matches M15's collector info bounds — the Retro boxes were copied from M15
-// as a starting point and share its canvas size.
+// Matches M15's collector info bounds and shares its canvas size.
 export const defaultCollectorInfoBounds = {
   x: 460,
   y: 3880,
@@ -25,10 +24,10 @@ export const defaultCollectorInfoBounds = {
   // neither a border color nor "No Border" ever reaches it.
   overrides: [],
   // Artist and creator name, each centered on its own line.
-  lines: retroCollectorInfoLines,
+  lines: fifthEditionCollectorInfoLines,
 } as const satisfies CollectorInfoBox;
 
-export const retroSettings = {
+export const fifthEditionSettings = {
   useNoBorder: {
     type: "boolean",
     label: "No Border",
@@ -44,11 +43,11 @@ export const retroSettings = {
   },
 } as const satisfies TemplateSettingsConfig;
 
-export const retroFrame = {
-  name: "Retro",
-  description: "Retro Frame",
+export const fifthEditionFrame = {
+  name: "5th Edition",
+  description: "5th Edition frame",
   previewImage: preview,
-  tags: ["Retro"],
+  tags: ["5th Edition"],
   config: {
     layouts: {
       normal: withCollectorInfoDefaults(
@@ -58,6 +57,6 @@ export const retroFrame = {
     },
   },
   templateSettings: {
-    ...retroSettings,
+    ...fifthEditionSettings,
   },
 } as const satisfies Frame;

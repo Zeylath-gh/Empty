@@ -4,11 +4,10 @@ import * as base from "./base";
 import * as land from "./land";
 import * as masks from "./masks";
 
-// Text box boundaries for the normal Retro frame (3264x4440 canvas).
+// Text box boundaries for the normal 5th Edition frame (3264x4440 canvas).
 //
-// Copied from M15's boxes as a starting point — the retro art was authored
-// against the same canvas size, but these coordinates have not been tuned to
-// its actual pinlines/text windows yet.
+// These coordinates share M15's canvas size but have not been tuned to the
+// frame's actual pinlines/text windows yet.
 const boxes: CardBoxes = {
   art: {
     x: 486,
@@ -88,7 +87,7 @@ export const regularLayoutConfig: LayoutConfig = {
     land,
   },
   masks,
-  // Retro frames print a two-color card on plain gold. With no pinlines mask
+  // This frame prints a two-color card on plain gold. With no pinlines mask
   // it would otherwise be halved into its two colors; hybrids still are.
   sectionColors: [
     { sections: ["base"], color: "m", when: { frameColor: "m" } },

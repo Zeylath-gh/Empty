@@ -1,8 +1,8 @@
 {
-  "id": "com.zeylathgh.empty.retro",
-  "slug": "retro",
+  "id": "com.zeylathgh.empty.fifth-edition",
+  "slug": "fifth-edition",
   "entry": "./src/index.ts",
-  "export": "retroFrame",
+  "export": "fifthEditionFrame",
   "author": {
     "name": "Card Anvil",
     "url": "https://github.com/Card-Anvil"

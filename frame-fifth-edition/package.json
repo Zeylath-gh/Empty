@@ -1,7 +1,7 @@
 {
-  "name": "@cardanvil/frame-retro",
+  "name": "frame-fifth-edition",
   "version": "0.1.0",
-  "description": "MTG Arena Retro frame.",
+  "description": "MTG Arena 5th Edition frame.",
   "license": "MIT",
   "type": "module",
   "repository": {
