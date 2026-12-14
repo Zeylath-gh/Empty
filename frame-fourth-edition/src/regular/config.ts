@@ -40,7 +40,7 @@ const boxes: CardBoxes = {
   },
   type: {
     x: 451,
-    y: 2425,
+    y: 2405,
     width: 2414,
     height: 220,
     fontFamily: "MPlantin",
@@ -52,7 +52,7 @@ const boxes: CardBoxes = {
   },
   setSymbol: {
     x: 2527,
-    y: 2481,
+    y: 2461,
     width: 300,
     height: 125,
   },
