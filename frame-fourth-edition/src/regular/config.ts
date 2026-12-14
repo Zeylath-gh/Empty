@@ -76,6 +76,7 @@ const boxes: CardBoxes = {
     shadowOffsetX: 6,
     shadowOffsetY: 6,
     textAlign: "center",
+    verticalAlign: "center",
   },
   ptImage: {
     x: 2572,
@@ -92,6 +93,7 @@ const boxes: CardBoxes = {
     shadow: true,
     shadowOffsetX: 6,
     shadowOffsetY: 6,
+    verticalAlign: "center",
     overrides: [],
     lines: [
       {
