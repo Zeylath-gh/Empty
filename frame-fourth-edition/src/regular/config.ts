@@ -51,10 +51,10 @@ const boxes: CardBoxes = {
     shadowOffsetY: 6,
   },
   setSymbol: {
-    x: 2788,
-    y: 2462,
-    width: 347,
-    height: 147,
+    x: 2527,
+    y: 2481,
+    width: 300,
+    height: 125,
   },
   rules: {
     x: 571,
