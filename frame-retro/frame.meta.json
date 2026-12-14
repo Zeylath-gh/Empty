@@ -1,5 +1,5 @@
 {
-  "id": "com.cardanvil.retro",
+  "id": "com.zeylathgh.empty.retro",
   "slug": "retro",
   "entry": "./src/index.ts",
   "export": "retroFrame",
