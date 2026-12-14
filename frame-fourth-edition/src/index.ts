@@ -1,6 +1,6 @@
 import { Frame, TemplateSettingsConfig } from "@cardanvil/frame-kit";
 
-import preview from "../preview.png";
+import preview from "./regular/w.png";
 import { regularLayoutConfig } from "./regular/config";
 
 const fourthEditionSettings = {
