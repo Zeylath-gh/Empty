@@ -52,7 +52,7 @@ const boxes: CardBoxes = {
   },
   setSymbol: {
     x: 2788,
-    y: 2527,
+    y: 2462,
     width: 347,
     height: 147,
   },
