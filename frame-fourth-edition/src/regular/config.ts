@@ -1,11 +1,14 @@
-import { CardBoxes, LayoutConfig } from "@cardanvil/frame-kit";
+import {
+  CardBoxes,
+  CollectorInfoBox,
+  LayoutConfig,
+} from "@cardanvil/frame-kit";
 
 import * as base from "./base";
 import * as land from "./land";
 import * as masks from "./masks";
 
-// Card Conjurer's 1500x2100 bounds mapped through the centered face crop to
-// the Anvil 3264x4440 sheet, including its 144x141px bleed.
+// Bounds are scaled from the reference card's frame outline to the Anvil sheet.
 const boxes: CardBoxes = {
   art: {
     x: 452,
@@ -21,6 +24,7 @@ const boxes: CardBoxes = {
     fontSize: 183,
     shadow: false,
     textAlign: "right",
+    verticalAlign: "center",
   },
   title: {
     x: 390,
@@ -29,7 +33,7 @@ const boxes: CardBoxes = {
     height: 171,
     fontFamily: "Goudy Medieval",
     color: "white",
-    fontSize: 171,
+    fontSize: 137,
     shadow: true,
     shadowOffsetX: 6,
     shadowOffsetY: 6,
@@ -41,7 +45,7 @@ const boxes: CardBoxes = {
     height: 226,
     fontFamily: "MPlantin",
     color: "white",
-    fontSize: 133,
+    fontSize: 108,
     shadow: true,
     shadowOffsetX: 6,
     shadowOffsetY: 6,
@@ -57,8 +61,7 @@ const boxes: CardBoxes = {
     y: 2665,
     width: 2214,
     height: 1135,
-    fontSize: 149,
-    textAlign: "center",
+    fontSize: 132,
   },
   pt: {
     x: 2584,
@@ -66,7 +69,7 @@ const boxes: CardBoxes = {
     width: 407,
     height: 179,
     color: "white",
-    fontSize: 179,
+    fontSize: 145,
     shadow: true,
     shadowOffsetX: 6,
     shadowOffsetY: 6,
@@ -76,6 +79,25 @@ const boxes: CardBoxes = {
     x: 2584,
     y: 3911,
   },
+  collectorInfo: {
+    x: 442,
+    y: 3896,
+    width: 2381,
+    height: 111,
+    fontFamily: "MPlantin",
+    fontSize: 111,
+    color: "white",
+    shadow: true,
+    shadowOffsetX: 6,
+    shadowOffsetY: 6,
+    overrides: [],
+    lines: [
+      {
+        align: "left",
+        elements: [{ type: "artist", prefix: "Illus. " }],
+      },
+    ],
+  } satisfies CollectorInfoBox,
 };
 
 export const regularLayoutConfig: LayoutConfig = {
