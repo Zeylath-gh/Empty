@@ -67,11 +67,11 @@ const boxes: CardBoxes = {
   },
   pt: {
     x: 2572,
-    y: 3927,
+    y: 3935,
     width: 407,
     height: 179,
     color: "white",
-    fontSize: 112,
+    fontSize: 118,
     shadow: true,
     shadowColor: "#000000",
     shadowOffsetX: 10,
@@ -81,7 +81,7 @@ const boxes: CardBoxes = {
   },
   ptImage: {
     x: 2572,
-    y: 3927,
+    y: 3935,
   },
   collectorInfo: {
     x: 442,
