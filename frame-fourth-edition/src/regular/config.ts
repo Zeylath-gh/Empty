@@ -57,10 +57,10 @@ const boxes: CardBoxes = {
     height: 151,
   },
   rules: {
-    x: 524,
-    y: 2685,
-    width: 2214,
-    height: 1095,
+    x: 540,
+    y: 2701,
+    width: 2182,
+    height: 1063,
     fontFamily: "MPlantin",
     flavorFontFamily: "MPlantin",
     fontSize: 153,
@@ -96,6 +96,7 @@ const boxes: CardBoxes = {
     lines: [
       {
         align: "left",
+        fontFamily: "MPlantin",
         elements: [{ type: "artist", prefix: "Illus. " }],
       },
     ],
