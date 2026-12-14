@@ -1,7 +1,7 @@
 {
   "name": "frame-fourth-edition",
   "version": "0.1.0",
-  "description": "Private 4th Edition frame scaffold without image assets.",
+  "description": "4th Edition frame package.",
   "license": "UNLICENSED",
   "type": "module",
   "repository": {

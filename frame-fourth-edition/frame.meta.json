@@ -3,7 +3,6 @@
   "slug": "fourth-edition",
   "entry": "./src/index.ts",
   "export": "fourthEditionFrame",
-  "private": true,
   "author": {
     "name": "Zeylath-gh",
     "url": "https://github.com/Zeylath-gh"
